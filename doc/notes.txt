@@ -13,9 +13,9 @@ python -m pip install -e ".[dev]" --upgrade
 
 
 
-python -m validator.validate projects/agentic-ai/agentic-001/project.yaml schemas/project.schema.json
+python -m validator.validate projects/mlops/mlops-002/project.yaml schemas/project.schema.json
 python -m pytest tests/test_importer.py -v
-python -m importer.import_project projects/agentic-ai/agentic-001/project.yaml schemas/project.schema.json
+python -m importer.import_project projects/mlops/mlops-002/project.yaml schemas/project.schema.json
 
 or
 
